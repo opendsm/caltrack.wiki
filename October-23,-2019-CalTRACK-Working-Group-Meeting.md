@@ -4,4 +4,4 @@ Notes from the October 23, 2019 Meeting: [CalTRACK WG - NOTES - 2019-10-23](http
 
 Video of the October 23, 2019 Meeting: [CalTRACK WG - VIDEO - 2019-10-23](https://drive.google.com/a/recurve.com/file/d/1_6MxJkRqJ38WtqePmHHa5PeyWTMZRkN5/view?usp=sharing)
 
-Slides from the October 23, 2019 Meeting: [CalTRACK WG - SLIDES - 2019-10-23](hhttps://drive.google.com/a/recurve.com/file/d/1dKAZlVzoeWlhjDRIq6de9gJi-O4ISx9t/view?usp=sharing)
+Slides from the October 23, 2019 Meeting: [CalTRACK WG - SLIDES - 2019-10-23](https://drive.google.com/a/recurve.com/file/d/1dKAZlVzoeWlhjDRIq6de9gJi-O4ISx9t/view?usp=sharing)
